@@ -1,0 +1,10 @@
+{
+  "description": "A modern, minimalist portfolio website with deep red and navy accents, helping professionals showcase their work, experience, and skills.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
