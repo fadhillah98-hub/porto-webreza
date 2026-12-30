@@ -8,7 +8,7 @@ const projects = [
     context: "SMAN 28 Bandung",
     cover: "ASAS",
     color: "bg-[#712e3c]",
-    image: "/images/proyek-asas.jpg"
+    image: "/images/proyek-asas.jpg",
     brief:
       "Sekolah membutuhkan alur asesmen digital untuk pelaksanaan ASAS, dengan pengelolaan kelas dan ujian dalam satu LMS.",
     description:
@@ -23,7 +23,7 @@ const projects = [
     context: "Gim literasi digital",
     cover: "AWARE",
     color: "bg-[#263955]",
-    image: "/images/proyek-aware.jpg"
+    image: "/images/proyek-aware.jpg",
     brief:
       "Materi literasi perlu memberi kesempatan untuk berlatih dalam konteks, bukan hanya membaca penjelasan.",
     description:
