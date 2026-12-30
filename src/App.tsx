@@ -449,7 +449,7 @@ export default function App() {
                     </div>
                   ) : (
                     <img
-                      src="images/profil.jpg"
+                      src="/iages/profil.jpg"
                       alt="Potret Reza Fadhillah yang paling baru-baru ini diambil pada tahun 2026"
                       width={438}
                       height={433}
