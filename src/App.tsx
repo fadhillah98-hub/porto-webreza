@@ -424,7 +424,7 @@ export default function App() {
                   Lihat Proyek <Icon kind="down" />
                 </a>
                 <a
-                  href="https://drive.google.com/drive/folders/1aO5lRrnemxIQKEglIKHAhFXoAxHU5cY7?usp=sharing"
+                  href="https://drive.google.com/file/d/1mLHtWMKdS94Emd-HA8E_izIRGlJdIs_O/view?usp=sharing"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex min-h-12 items-center gap-3 border border-[#677184] px-4 text-sm font-semibold transition-colors hover:border-paper hover:bg-paper hover:text-ink"
