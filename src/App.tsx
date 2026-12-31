@@ -626,7 +626,7 @@ export default function App() {
                 Profil GitHub <Icon />
               </a>
               <a
-                href="https://drive.google.com/drive/folders/1aO5lRrnemxIQKEglIKHAhFXoAxHU5cY7?usp=sharing"
+                href="https://drive.google.com/file/d/1mLHtWMKdS94Emd-HA8E_izIRGlJdIs_O/view?usp=sharing"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex min-h-12 items-center gap-6 bg-paper px-5 text-sm font-semibold text-ink transition-colors hover:bg-white"
